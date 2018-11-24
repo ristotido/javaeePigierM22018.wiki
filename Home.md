@@ -1,5 +1,4 @@
-### ### ****TRAVAUX DE RECHERCHE :****
-_KUBERNETES /DOKERS_
+
 
 I-	Présentation
 Avant de parler de  parler de KUBERNETES et DOCKER il faudrait aborder la notion de conteneur.
@@ -20,7 +19,7 @@ II.2-      INCONVENIENTS
 •	les conteneurs s'exécutent sur un système d’exploitation et partagent la majeure partie du noyau sous-jacent ainsi qu'un grand nombre de fichiers binaires et de bibliothèques. les dépendances imposées aux conteneurs peuvent limiter la portabilité entre serveurs.
 •	Les  conteneurs ne repose que sur un seul système d’exploitation, la diversification des systèmes d’exploitation n’est pas possible avec la conteneurisation, où est plus compliquée à mettre en place .
 
-III-	DOCKERS
+III-	kUBERNETS
     III.1-     PRESENTATION
 Kubernetes, (k8s ) ou encore « kube », conçu à l'origine par Google et offert à la Cloud Native Computing Foundation. C’est une plateforme Open Source qui automatise l'exploitation des conteneurs Linux.
 En d'autres termes, Kubernetes nous  aide à gérer facilement et efficacement des clusters au sein desquels vous aurez rassemblé des groupes d'hôtes exécutant des conteneurs Linux. Ces clusters peuvent couvrir des hôtes situés dans des clouds publics, privés ou hybrides.
@@ -34,9 +33,8 @@ III.1-   AVANTAGES
 accède directement  à son environnement d’exécution (qui est le conteneur) pour y déployer son code, et c’est kubernetes qui s’occupe des  couches d’infrastructures sous-jacentes.
 •	Permet de créer des services applicatifs (que ce soit front end ou backend) et ceci sur plusieurs conteneurs, planifie l’exécution de ces conteneurs dans un cluster, assure leur monitoring
 
-III.2-   AVANTAGES
+III.2-   INCONVENIENT
 •	il n’est pas simple de maintenir une infrastructure comme kubernetes en production.
 
 IV-	RELATIONS ENTRE KUBERNETES ET DOCKERS
 Comme mentionné précédemment, Docker et Kubernetes travaillent à différents niveaux.  Kubernetes peut s’intégrer au moteur Docker pour coordonner la planification et l’exécution des conteneurs Docker sur Kubelets . Lorsqu'ils sont utilisés ensemble, Docker et Kubernetes sont d'excellents outils pour développer une architecture cloud moderne, mais ils sont fondamentalement différents.  En réalité, ils ne sont pas directement comparables, ont des racines différentes et résolvent des problèmes différents. Docker est une plate-forme et un outil permettant de créer, de distribuer et d’exécuter des conteneurs Docker. Il offre son propre outil de clustering natif qui peut être utilisé pour orchestrer et planifier des conteneurs sur des clusters de machines. Kubernetes est un système d’orchestration de conteneurs pour les conteneurs Docker.
-
